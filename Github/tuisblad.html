@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="af">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuisblad</title>
+  <style>
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: linear-gradient(to bottom, #c9d1cb, #3b3d3c);
+      margin: 0;
+      padding: 0;
+      color: #2c3e50;
+    }
+    header {
+      background: #2f4f4f;
+      color: white;
+      padding: 2rem 0;
+      border-bottom: 5px solid #a3b9a5;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0.5rem 0;
+      font-size: 2.5rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+    nav a, nav span {
+      font-weight: bold;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    nav a {
+      color: white;
+      background: #3b3d3c;
+    }
+    nav a:hover {
+      background: #a3b9a5;
+      color: #2c3e50;
+    }
+    nav span.active {
+      background: #f1c40f;
+      color: #2c3e50;
+      cursor: default;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+    h2 {
+      color: #2c3e50;
+      border-left: 6px solid #a3b9a5;
+      padding-left: 10px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .abstrak {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: #f0f5f0;
+      border-left: 6px solid #a3b9a5;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📦 Tegnologie in Aflaai Dienste</h1>
+    <nav>
+      <span class="active">🏠 Tuisblad</span>
+      <a href="inligting.html">📑 Inligting</a>
+      <a href="bibliografie.html">📚 Bibliografie</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Fokus vraag</h2>
+    <p>Wat is die impak van tegnologie op die aflewerings-/koerierdienste in Suid-Afrika?</p>
+
+    <div class="abstrak">
+      <h3>Abstrak</h3>
+      <p>
+        Tegnologie speel ’n sentrale rol in die ontwikkeling en funksionering van aflaai-dienste.
+        Moderne aflaai-platforms maak gebruik van gevorderde sagteware, wolkrekenaars, en data-oordragprotokolle
+        om vinnige en veilige toegang tot digitale inhoud moontlik te maak. Hierdie dienste sluit in die aflaai
+        van toepassings, musiek, videos, speletjies en dokumente, wat gebruikers gerieflik vanaf enige toestel kan verkry.
+        Verder verseker enkripsie en sekuriteitsprotokolle dat data teen kuberbedreigings beskerm word,
+        terwyl algoritmes en kunsmatige intelligensie gebruikerservaring verbeter deur persoonlike aanbevelings
+        en optimalisering van aflaaispoed. Aflaai-dienste is dus nie net ’n hulpmiddel tot toegang tot digitale inhoud nie,
+        maar ’n integrale deel van die digitale ekonomie wat innovasie, doeltreffendheid en konnektiwiteit bevorder.
+      </p>
+    </div>
+
+    <div class="abstrak">
+      <h3>Opsomming</h3>
+      <p>
+        Hierdie projek ondersoek hoe tegnologie die aflewerings- en koerierbedryf in Suid-Afrika beïnvloed.
+        Met die gebruik van GPS, kunsmatige intelligensie (KI), mobiele toepassings en wolkrekenaars het afleweringsdienste
+        baie meer doeltreffend en betroubaar geword. Tegnologie help ondernemings om aflewerings vinniger te voltooi,
+        roetes beter te beplan en kliënte intydse opdaterings te gee oor hul pakkette.
+      </p>
+      <p>
+        Die studie wys dat moderne stelsels soos aanlyn opsporing en outomatiese bestelplatforms die kwaliteit van
+        kliëntediens verbeter. Terselfdertyd bring tegnologie ook uitdagings, soos hoë koste van instandhouding,
+        sekuriteitsrisiko’s en die behoefte aan voortdurende opleiding.
+      </p>
+      <p>
+        Deur die versameling en analise van data is bevind dat tegnologie ’n noodsaaklike rol speel in die groei
+        van Suid-Afrika se logistieke sektor. Dit bevorder innovasie, skep nuwe werksgeleenthede en help om die ekonomie
+        te moderniseer. Die toekoms van afleweringsdienste sal waarskynlik gekenmerk word deur verdere tegnologiese
+        vooruitgang, soos selfbestuurvoertuie en KI-gebaseerde besluitneming.
+      </p>
+    </div>
+  </main>
+
+  <style>
+  #backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #333;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+  }
+  #backToTop:hover {
+    background-color: #555;
+  }
+  </style>
+
+  <div id="backToTop">⬆ Terug na Bo</div>
+
+  <script>
+  const backToTop = document.getElementById('backToTop');
+  window.onscroll = function() {
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+      backToTop.style.display = "block";
+    } else {
+      backToTop.style.display = "none";
+    }
+  };
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  </script>
+
+</body>
+</html>

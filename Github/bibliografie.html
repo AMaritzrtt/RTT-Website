@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="af">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bibliografie</title>
+  <style>
+    body {font-family:Georgia,'Times New Roman',serif;background:linear-gradient(to bottom,#c9d1cb,#3b3d3c);margin:0;padding:0;color:#2c3e50;}
+    header{background:#2f4f4f;color:white;padding:2rem 0;border-bottom:5px solid #a3b9a5;text-align:center;}
+    header h1{margin:0;font-size:2.5rem;text-transform:uppercase;}
+    nav{display:flex;justify-content:center;gap:2rem;margin-top:1rem;}
+    nav a,nav span{font-weight:bold;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;transition:all 0.3s ease;}
+    nav a{color:white;background:#3b3d3c;}
+    nav a:hover{background:#a3b9a5;color:#2c3e50;}
+    nav span.active{background:#f1c40f;color:#2c3e50;cursor:default;}
+    main{max-width:900px;margin:2rem auto;padding:2rem;background:#ffffff;border-radius:15px;box-shadow:0 6px 15px rgba(0,0,0,0.2);line-height:1.8;}
+    h2{color:#2c3e50;border-left:6px solid #a3b9a5;padding-left:10px;font-family:Arial,Helvetica,sans-serif;}
+    ul{padding-left:1.5rem;}
+    li{margin:0.7rem 0;}
+    a{color:#3498db;text-decoration:none;}
+    a:hover{text-decoration:underline;}
+
+    /* Terug na bo knoppie */
+    #backToTop {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 99;
+      font-size: 20px;
+      border: none;
+      outline: none;
+      background-color: #2f4f4f;
+      color: white;
+      cursor: pointer;
+      padding: 12px 16px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    #backToTop:hover {
+      background-color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📚 Bibliografie</h1>
+    <nav>
+      <a href="index.html">🏠 Tuisblad</a>
+      <a href="inligting.html">📑 Inligting</a>
+      <span class="active">📚 Bibliografie</span>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Bronne</h2>
+    <ul>
+      <li>OrderFor. (2022). The Role of GPS Tracking in Efficient Courier Operations. <a href="https://blog.orderfor.net/the-role-of-gps-tracking-in-efficient-courier-operations/" target="_blank">Lees meer</a></li>
+      <li>ITWeb. (2024). How AI is shaping the future of logistics in SA. <a href="https://www.itweb.co.za/article/how-ai-is-shaping-the-future-of-logistics-in-sa/KA3WwqdzreE7rydZ" target="_blank">Lees meer</a></li>
+      <li>Locate2U. (2023). The Role of GPS Tracking in Modern Delivery Businesses. <a href="https://www.locate2u.com/gps-tracking/the-role-of-gps-tracking-in-modern-delivery-businesses/" target="_blank">Lees meer</a></li>
+      <li>ChatGPT. (2025). OpenAI ChatGPT. <a href="https://openai.com/" target="_blank">Lees meer</a></li>
+    </ul>
+  </main>
+
+  <!-- Terug na bo knoppie -->
+  <button id="backToTop" title="Terug na bo">⬆️</button>
+
+  <script>
+    const backToTopButton = document.getElementById("backToTop");
+
+    window.onscroll = function() {
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        backToTopButton.style.display = "block";
+      } else {
+        backToTopButton.style.display = "none";
+      }
+    };
+
+    backToTopButton.onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</h
